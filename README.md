@@ -188,6 +188,8 @@ cd /path/to/goldbach-work/lean && lake env lean /path/to/cert/SeventeenFits46756
 
 也就是说：即使持有仓库写权限，也不能用一条 `git push` 把 `main` 覆盖掉；误操作会停在 PR 这一步，可回滚、可审阅。
 
+规则已实测（2026-12-02，ruleset id `28499880`）：直接 `git push` 到 `main` 被拒绝（`GH013: Cannot update this protected ref` / `Changes must be made through a pull request`），功能分支推送与删除正常，PR 合并路径可用。
+
 如需临时直接推送（例如只有一处笔误），在 **Settings → Rules → protect-default-branch** 里把 enforcement 改成 Disabled，改完再启用。
 
 **规则管不到的两件事**：仓库本身被删除（个人仓库没有第二管理员，只能用本地镜像/定期备份对冲），以及账号被盗用。建议保留本地 `clone` 作为备份。
