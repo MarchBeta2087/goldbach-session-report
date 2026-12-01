@@ -175,7 +175,24 @@ cd /path/to/goldbach-work/lean && lake env lean /path/to/cert/SeventeenFits46756
 
 ---
 
-## 10. 许可与声明
+## 10. 仓库保护
+
+`main` 上启用了 ruleset `protect-default-branch`：
+
+| 规则 | 作用 |
+|---|---|
+| `deletion` | 禁止删除 `main` |
+| `non_fast_forward` | 禁止强推（`push --force`） |
+| `update` | 禁止**直接推送**到 `main`：所有改动必须走 Pull Request |
+| `pull_request` | 允许自建 PR 并合并（`required_approving_review_count: 0`），但必须走 PR 这一步 |
+
+也就是说：即使持有仓库写权限，也不能用一条 `git push` 把 `main` 覆盖掉；误操作会停在 PR 这一步，可回滚、可审阅。
+
+如需临时直接推送（例如只有一处笔误），在 **Settings → Rules → protect-default-branch** 里把 enforcement 改成 Disabled，改完再启用。
+
+**规则管不到的两件事**：仓库本身被删除（个人仓库没有第二管理员，只能用本地镜像/定期备份对冲），以及账号被盗用。建议保留本地 `clone` 作为备份。
+
+## 11. 许可与声明
 
 本仓内容以 **CC0 1.0 Universal**（公有领域奉献）发布，见 [`LICENSE`](LICENSE)。
 
