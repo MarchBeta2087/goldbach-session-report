@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# unittest fixtures created by tools/test_check_task_status.py
+.status-test-*/
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Lean build output, if this directory is ever dropped into a lake project
+.lake/
+*.olean
+*.ilean
