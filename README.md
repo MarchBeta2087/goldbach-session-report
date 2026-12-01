@@ -177,22 +177,25 @@ cd /path/to/goldbach-work/lean && lake env lean /path/to/cert/SeventeenFits46756
 
 ## 10. 仓库保护
 
-`main` 上启用了 ruleset `protect-default-branch`：
+`main` 上启用了 ruleset `protect-default-branch`（id `28499880`）：
 
 | 规则 | 作用 |
 |---|---|
 | `deletion` | 禁止删除 `main` |
-| `non_fast_forward` | 禁止强推（`push --force`） |
-| `update` | 禁止**直接推送**到 `main`：所有改动必须走 Pull Request |
-| `pull_request` | 允许自建 PR 并合并（`required_approving_review_count: 0`），但必须走 PR 这一步 |
+| `non_fast_forward` | 禁止强推（`git push --force`） |
+| `pull_request` | 禁止直接推送：所有改动必须经由 Pull Request；同时允许自建 PR 并合并（`required_approving_review_count: 0`，单人仓库可自审自合） |
 
 也就是说：即使持有仓库写权限，也不能用一条 `git push` 把 `main` 覆盖掉；误操作会停在 PR 这一步，可回滚、可审阅。
 
-规则已实测（2026-12-02，ruleset id `28499880`）：直接 `git push` 到 `main` 被拒绝（`GH013: Cannot update this protected ref` / `Changes must be made through a pull request`），功能分支推送与删除正常，PR 合并路径可用。
+**已实测（2026-12-02）的三条**：
+
+- 直接 `git push` 到 `main` → 被拒：`GH013 ... Changes must be made through a pull request`；
+- 功能分支推送、删除正常；PR 可以 squash 合并并自动删分支（本仓 PR #1 即以此方式合入）；
+- **踩过一次的坑**：最初还加了 `update`（Restrict updates）规则，结果连 **PR 合并**也被挡（`base branch policy prohibits the merge`）。`pull_request` 规则本身已经禁止直接推送，`update` 是多余的且会锁死合并路径，所以最终只保留上面三条。
 
 如需临时直接推送（例如只有一处笔误），在 **Settings → Rules → protect-default-branch** 里把 enforcement 改成 Disabled，改完再启用。
 
-**规则管不到的两件事**：仓库本身被删除（个人仓库没有第二管理员，只能用本地镜像/定期备份对冲），以及账号被盗用。建议保留本地 `clone` 作为备份。
+**规则管不到的两件事**：仓库本身被删除（个人仓库没有第二管理员，只能用本地 `clone` / 定期备份对冲），以及账号被盗用。建议保留本地 `clone` 作为备份。
 
 ## 11. 许可与声明
 
