@@ -5,6 +5,9 @@ __pycache__/
 # unittest fixtures created by tools/test_check_task_status.py
 .status-test-*/
 
+# unittest fixtures created by tools/test_task_audit.py
+scratch/
+
 # editor / OS
 .DS_Store
 .vscode/

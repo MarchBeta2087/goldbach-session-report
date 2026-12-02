@@ -1,0 +1,14 @@
+{
+ "pool_requested": 1297,
+ "statements_recovered": 523,
+ "by_kind": {
+  "cut": 415,
+  "premise": 108
+ },
+ "missing": 774,
+ "findings_total": 110,
+ "premise_level": 29,
+ "repeated_premise_groups": 81,
+ "tree": "e55f64b25",
+ "snapshot": "2026-12-02T21:45+08:00"
+}

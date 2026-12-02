@@ -1,0 +1,768 @@
+[
+ {
+  "kind": "restates_parent",
+  "cut": "Cut1049b1975fb936728639eec5.lean",
+  "parent_key": "1049b1975fb936728639eec5",
+  "theorem": "Conjectures.Cuts.Cut1049b1975fb936728639eec5",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∀ (x3 : ℕ), ∃ (x4 : ℝ), (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x6 : ℝ) ^ (1 / 2 : ℝ) ≤ (↑x7 : ℝ)"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∀ (x3 : ℕ), ∃ (x4 : ℝ), (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x6 : ℝ) ^ (1 / 2 : ℝ) ≤ (↑x7 : ℝ)"
+  ],
+  "parent_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13) ∧ Nat.Prime (x12 - x13 + (6 : ℕ))}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) / ((1 : ℝ) + Real.log (↑x6 : ℝ)) ^ x3",
+  "premise_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13) ∧ Nat.Prime (x12 - x13 + (6 : ℕ))}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) / ((1 : ℝ) + Real.log (↑x6 : ℝ)) ^ x3",
+  "child_ids": [
+   "L-goldbach-cut-eaa92784fea63d950af834e2"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut2934460d5f8bdb74378ccebf.lean",
+  "parent_key": "2934460d5f8bdb74378ccebf",
+  "theorem": "Conjectures.Cuts.Cut2934460d5f8bdb74378ccebf",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∀ (x3 x4 : ℝ), (0 : ℝ) < x3",
+   "(0 : ℝ) < x4",
+   "∃ (x7 : ℕ), ∀ (x8 x9 : ℕ), x7 ≤ x8",
+   "x9 ≤ x8",
+   "↑x8 ^ (7 / 120 : ℝ) * Real.log ↑x8 ^ x3 ≤ ↑x9"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∀ (x3 x4 : ℝ), (0 : ℝ) < x3",
+   "(0 : ℝ) < x4",
+   "∃ (x7 : ℕ), ∀ (x8 x9 : ℕ), x7 ≤ x8",
+   "x9 ≤ x8",
+   "↑x8 ^ (7 / 120 : ℝ) * Real.log ↑x8 ^ x3 ≤ ↑x9"
+  ],
+  "parent_body": "↑{x13 ∈ Finset.Icc (x8 - x9) x8 | (4 : ℕ) ≤ x13 ∧ Even x13 ∧ ∀ x14 ∈ Finset.range (x13 + (1 : ℕ)), ¬(Nat.Prime x14 ∧ Nat.Prime (x13 - x14))}.card ≤ x4 * ↑x9 / Real.log ↑x8 ^ x1",
+  "premise_body": "↑{x13 ∈ Finset.Icc (x8 - x9) x8 | (4 : ℕ) ≤ x13 ∧ Even x13 ∧ ∀ x14 ∈ Finset.range (x13 + (1 : ℕ)), ¬(Nat.Prime x14 ∧ Nat.Prime (x13 - x14))}.card ≤ x4 * ↑x9 / Real.log ↑x8 ^ x1",
+  "child_ids": [
+   "L-goldbach-cut-84c7666f5f8955efe6b65497"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut2b52b4e57e3ba01da7d59731.lean",
+  "parent_key": "2b52b4e57e3ba01da7d59731",
+  "theorem": "Conjectures.Cuts.Cut2b52b4e57e3ba01da7d59731",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 / 2 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 / 2 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "parent_body": "(0 : ℕ) < {x8 ∈ (Finset.range (x5 + (1 : ℕ))).product (Fintype.piFinset fun (x8 : Fin (6 : ℕ)) => Finset.range (x5 + (1 : ℕ))) | Nat.Prime x8.1 ∧ Nat.Prime (x5 - (x8.1 + ∑ x9 : Fin (6 : ℕ), (2 : ℕ) ^ (x8.2 x9 + (1 : ℕ)))) ∧ (↑(∑ x9 : Fin (6 : ℕ), (2 : ℕ) ^ (x8.2 x9 + (1 : ℕ))) : ℝ) ≤ (↑x5 : ℝ) ^ x1}.card",
+  "premise_body": "(0 : ℕ) < {x8 ∈ (Finset.range (x5 + (1 : ℕ))).product (Fintype.piFinset fun (x8 : Fin (6 : ℕ)) => Finset.range (x5 + (1 : ℕ))) | Nat.Prime x8.1 ∧ Nat.Prime (x5 - (x8.1 + ∑ x9 : Fin (6 : ℕ), (2 : ℕ) ^ (x8.2 x9 + (1 : ℕ)))) ∧ (↑(∑ x9 : Fin (6 : ℕ), (2 : ℕ) ^ (x8.2 x9 + (1 : ℕ))) : ℝ) ≤ (↑x5 : ℝ) ^ x1}.card",
+  "child_ids": [
+   "L-goldbach-cut-cbb9e75c12144eaaf3233604"
+  ]
+ },
+ {
+  "kind": "numeric_variant_of_parent",
+  "cut": "Cut31cb02db070ad0a20e97a2f7.lean",
+  "parent_key": "31cb02db070ad0a20e97a2f7",
+  "theorem": "Conjectures.Cuts.Cut31cb02db070ad0a20e97a2f7",
+  "position": 1,
+  "parent_guards": [
+   "∀ A : ℝ",
+   "0 < A",
+   "∃ (C : ℝ) (X₀ : ℕ), 0 < C ∧ ∀ X : ℕ, X₀ ≤ X",
+   "∃ B : ℕ"
+  ],
+  "premise_guards": [
+   "∀ A : ℝ",
+   "0 < A",
+   "∃ (C : ℝ) (X₀ : ℕ), 0 < C ∧ ∀ X : ℕ, X₀ ≤ X",
+   "∃ B : ℕ"
+  ],
+  "parent_body": "ℝ, (∀ q ∈ Finset.Icc 1 ⌊(X : ℝ) ^ (3 / 5 : ℝ)⌋₊, ∀ a : ℕ, Nat.Coprime a q → |(∑ k ∈ (Finset.Icc 1 X).filter (fun k => k % q = a % q), ArithmeticFunction.vonMangoldt k) - (X : ℝ) / (Nat.totient q : ℝ)| ≤ B q) ∧ (∑ q ∈ Finset.Icc 1 ⌊(X : ℝ) ^ (3 / 5 : ℝ)⌋₊, B q) ≤ C * (X : ℝ) / (Real.log (X : ℝ)) ^ A",
+  "premise_body": "ℝ,\n      (∀ q ∈ Finset.Icc 1 ⌊(X : ℝ) ^ (1 / 2 : ℝ)⌋₊, ∀ a : ℕ, Nat.Coprime a q →\n        |(∑ k ∈ (Finset.Icc 1 X).filter (fun k => k % q = a % q), ArithmeticFunction.vonMangoldt k) -\n          (X : ℝ) / (Nat.totient q : ℝ)| ≤ B q) ∧\n      (∑ q ∈ Finset.Icc 1 ⌊(X : ℝ) ^ (1 / 2 : ℝ)⌋₊, B q) ≤ C * (X : ℝ) / (Real.log (X : ℝ)) ^ A",
+  "child_ids": [
+   "L-goldbach-cut-495991195afd5a4e23f06408",
+   "L-goldbach-cut-746a3d61c9fbf1fc2d13ff6a"
+  ]
+ },
+ {
+  "kind": "numeric_variant_of_parent",
+  "cut": "Cut450ccb0ec0320542fe5124c2.lean",
+  "parent_key": "450ccb0ec0320542fe5124c2",
+  "theorem": "Conjectures.Cuts.Cut450ccb0ec0320542fe5124c2",
+  "position": 3,
+  "parent_guards": [
+   "∀ (x1 x2 x3 : ℕ)",
+   "(3 : ℕ) ≤ x1",
+   "x1 ≤ (105 : ℕ)",
+   "Even x1",
+   "x2 < x1",
+   "x2.Coprime x1",
+   "(10 : ℕ) ^ (12 : ℕ) ≤ x3"
+  ],
+  "premise_guards": [
+   "∀ (x1 x2 x3 : ℕ)",
+   "(3 : ℕ) ≤ x1",
+   "x1 ≤ (105 : ℕ)",
+   "(4 : ℕ) ∣ x1",
+   "x2 < x1",
+   "x2.Coprime x1",
+   "(10 : ℕ) ^ (12 : ℕ) ≤ x3"
+  ],
+  "parent_body": "|∑ x10 ∈ Finset.range (x3 + (1 : ℕ)) with x10 % x1 = x2 % x1, ArithmeticFunction.vonMangoldt x10 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((3360 : ℝ) * Real.log ↑x3)",
+  "premise_body": "|∑ x12 ∈ Finset.range (x3 + (1 : ℕ)) with x12 % x1 = x2 % x1, ArithmeticFunction.vonMangoldt x12 - ↑x3 / ↑x1.totient| ≤ ↑x3 / ((3360 : ℝ) * Real.log ↑x3)",
+  "child_ids": [
+   "L-goldbach-cut-4381fe7877266b4ee454085a"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut48f7bba63d1fee69c269f493.lean",
+  "parent_key": "48f7bba63d1fee69c269f493",
+  "theorem": "Conjectures.Cuts.Cut48f7bba63d1fee69c269f493",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4"
+  ],
+  "parent_body": "↑{x6 ∈ Finset.Ioc (x4 + x4 / (2 : ℕ)) ((2 : ℕ) * x4) | (4 : ℕ) ≤ x6 ∧ Even x6 ∧ ¬∃ x7 ∈ Finset.range (x6 + (1 : ℕ)), Nat.Prime x7 ∧ Nat.Prime (x6 - x7)}.card ≤ x1 * √↑x4",
+  "premise_body": "↑{x6 ∈ Finset.Ioc (x4 + x4 / (2 : ℕ)) ((2 : ℕ) * x4) | (4 : ℕ) ≤ x6 ∧ Even x6 ∧ ¬∃ x7 ∈ Finset.range (x6 + (1 : ℕ)), Nat.Prime x7 ∧ Nat.Prime (x6 - x7)}.card ≤ x1 * √↑x4",
+  "child_ids": [
+   "L-goldbach-cut-bbd2640d693a484369729714"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut5aef1a9e061e13576454dc3c.lean",
+  "parent_key": "5aef1a9e061e13576454dc3c",
+  "theorem": "Conjectures.Cuts.Cut5aef1a9e061e13576454dc3c",
+  "position": 1,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "x1 ≤ (1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "parent_body": "∃ (x8 : ℕ) (x9 : ℕ), Nat.Prime x8 ∧ Nat.Prime x9 ∧ ∃ (x10 : Fin (6 : ℕ) → ℕ), x5 = x8 + x9 + ∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ)) ∧ (↑(∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ))) : ℝ) ≤ (↑x5 : ℝ) ^ x1",
+  "premise_body": "∃ (x8 : ℕ) (x9 : ℕ), Nat.Prime x8 ∧ Nat.Prime x9 ∧ ∃ (x10 : Fin (6 : ℕ) → ℕ), x5 = x8 + x9 + ∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ)) ∧ (↑(∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ))) : ℝ) ≤ (↑x5 : ℝ) ^ x1",
+  "child_ids": [
+   "L-goldbach-cut-e853e69252ae1b2591a87e1d"
+  ]
+ },
+ {
+  "kind": "numeric_variant_of_parent",
+  "cut": "Cut7871ffa002ba7146c30c653a.lean",
+  "parent_key": "7871ffa002ba7146c30c653a",
+  "theorem": "Conjectures.Cuts.Cut7871ffa002ba7146c30c653a",
+  "position": 1,
+  "parent_guards": [
+   "(∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ))",
+   "∀ (x2 : ℝ) (x3 x4 : ℕ), (100 : ℝ) ≤ x2",
+   "(3 : ℕ) ≤ x3",
+   "x4.Coprime x3",
+   "↑x3 ≤ √x2"
+  ],
+  "premise_guards": [
+   "(∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ))",
+   "∀ (x2 : ℝ) (x3 x4 : ℕ), (100 : ℝ) ≤ x2",
+   "(3 : ℕ) ≤ x3",
+   "x4.Coprime x3",
+   "↑x3 ^ (2 : ℕ) < x2",
+   "(10 : ℝ) ^ (8 : ℕ) ≤ x2"
+  ],
+  "parent_body": "-(√x2 * (Real.log x2 ^ (2 : ℕ) / ((8 : ℝ) * Real.pi) + Real.log ↑x3 * Real.log x2 / ((2 : ℝ) * Real.pi) + (3 / 4 : ℝ) * Real.log x2 + (1 / 2 : ℝ) * Real.log ↑x3)) ≤ ∑ x9 ∈ Finset.Icc (1 : ℕ) ⌊x2⌋₊ with x9 ≡ x4 [MOD x3], ArithmeticFunction.vonMangoldt x9 - x2 / ↑x3.totient",
+  "premise_body": "-(√x2 * (Real.log x2 ^ (2 : ℕ) / ((8 : ℝ) * Real.pi) + Real.log ↑x3 * Real.log x2 / ((2 : ℝ) * Real.pi) + (3 / 4 : ℝ) * Real.log x2 + (1 / 2 : ℝ) * Real.log ↑x3)) ≤ ∑ x10 ∈ Finset.Icc (1 : ℕ) ⌊x2⌋₊ with x10 ≡ x4 [MOD x3], ArithmeticFunction.vonMangoldt x10 - x2 / ↑x3.totient",
+  "child_ids": [
+   "L-goldbach-cut-cb2cdc05d9ffe4463f41792f"
+  ]
+ },
+ {
+  "kind": "numeric_variant_of_parent",
+  "cut": "Cut7871ffa002ba7146c30c653a.lean",
+  "parent_key": "7871ffa002ba7146c30c653a",
+  "theorem": "Conjectures.Cuts.Cut7871ffa002ba7146c30c653a",
+  "position": 2,
+  "parent_guards": [
+   "(∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ))",
+   "∀ (x2 : ℝ) (x3 x4 : ℕ), (100 : ℝ) ≤ x2",
+   "(3 : ℕ) ≤ x3",
+   "x4.Coprime x3",
+   "↑x3 ≤ √x2"
+  ],
+  "premise_guards": [
+   "(∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ))",
+   "∀ (x2 : ℝ) (x3 x4 : ℕ), (100 : ℝ) ≤ x2",
+   "(3 : ℕ) ≤ x3",
+   "x4.Coprime x3",
+   "↑x3 ^ (2 : ℕ) < x2",
+   "x2 < (10 : ℝ) ^ (8 : ℕ)"
+  ],
+  "parent_body": "-(√x2 * (Real.log x2 ^ (2 : ℕ) / ((8 : ℝ) * Real.pi) + Real.log ↑x3 * Real.log x2 / ((2 : ℝ) * Real.pi) + (3 / 4 : ℝ) * Real.log x2 + (1 / 2 : ℝ) * Real.log ↑x3)) ≤ ∑ x9 ∈ Finset.Icc (1 : ℕ) ⌊x2⌋₊ with x9 ≡ x4 [MOD x3], ArithmeticFunction.vonMangoldt x9 - x2 / ↑x3.totient",
+  "premise_body": "-(√x2 * (Real.log x2 ^ (2 : ℕ) / ((8 : ℝ) * Real.pi) + Real.log ↑x3 * Real.log x2 / ((2 : ℝ) * Real.pi) + (3 / 4 : ℝ) * Real.log x2 + (1 / 2 : ℝ) * Real.log ↑x3)) ≤ ∑ x10 ∈ Finset.Icc (1 : ℕ) ⌊x2⌋₊ with x10 ≡ x4 [MOD x3], ArithmeticFunction.vonMangoldt x10 - x2 / ↑x3.totient",
+  "child_ids": [
+   "L-goldbach-cut-e6c93e7f89ada1df208f2fd1"
+  ]
+ },
+ {
+  "kind": "numeric_variant_of_parent",
+  "cut": "Cut7b23d8eec81b54344586961a.lean",
+  "parent_key": "7b23d8eec81b54344586961a",
+  "theorem": "Conjectures.Cuts.Cut7b23d8eec81b54344586961a",
+  "position": 1,
+  "parent_guards": [
+   "∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2"
+  ],
+  "premise_guards": [
+   "∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2",
+   "(3 : ℕ) ∣ x2"
+  ],
+  "parent_body": "∃ (x4 : ℕ) (x5 : ℕ), Nat.Prime x4 ∧ Nat.Prime x5 ∧ x4 + x5 = (2 : ℕ) * x2 ^ (6 : ℕ)",
+  "premise_body": "∃ (x5 : ℕ) (x6 : ℕ),\n      Nat.Prime x5 ∧ Nat.Prime x6 ∧ x5 + x6 = (2 : ℕ) * x2 ^ (6 : ℕ)",
+  "child_ids": [
+   "L-goldbach-cut-39c0cf2eb50a7c16f9337795",
+   "L-goldbach-cut-f71f8c3d84b8363f6f2a7975"
+  ]
+ },
+ {
+  "kind": "numeric_variant_of_parent",
+  "cut": "Cut7b23d8eec81b54344586961a.lean",
+  "parent_key": "7b23d8eec81b54344586961a",
+  "theorem": "Conjectures.Cuts.Cut7b23d8eec81b54344586961a",
+  "position": 2,
+  "parent_guards": [
+   "∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2"
+  ],
+  "premise_guards": [
+   "∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2",
+   "¬(3 : ℕ) ∣ x2"
+  ],
+  "parent_body": "∃ (x4 : ℕ) (x5 : ℕ), Nat.Prime x4 ∧ Nat.Prime x5 ∧ x4 + x5 = (2 : ℕ) * x2 ^ (6 : ℕ)",
+  "premise_body": "∃ (x5 : ℕ) (x6 : ℕ),\n      Nat.Prime x5 ∧ Nat.Prime x6 ∧ x5 + x6 = (2 : ℕ) * x2 ^ (6 : ℕ)",
+  "child_ids": [
+   "L-goldbach-cut-701c42e09b08e69ae15b6d0d",
+   "L-goldbach-cut-7dee3ef443c6e4b9035e78b3"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut7c15f173fd2b165866a2c18f.lean",
+  "parent_key": "7c15f173fd2b165866a2c18f",
+  "theorem": "Conjectures.Cuts.Cut7c15f173fd2b165866a2c18f",
+  "position": 1,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "x1 ≤ (1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "parent_body": "∃ (x8 : ℕ) (x9 : ℕ), Nat.Prime x8 ∧ Nat.Prime x9 ∧ ∃ (x10 : Fin (6 : ℕ) → ℕ), x5 = x8 + x9 + ∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ)) ∧ (↑(∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ))) : ℝ) ≤ (↑x5 : ℝ) ^ x1 ∧ x9 ≤ x8",
+  "premise_body": "∃ (x8 : ℕ) (x9 : ℕ), Nat.Prime x8 ∧ Nat.Prime x9 ∧ ∃ (x10 : Fin (6 : ℕ) → ℕ), x5 = x8 + x9 + ∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ)) ∧ (↑(∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ))) : ℝ) ≤ (↑x5 : ℝ) ^ x1 ∧ x9 ≤ x8",
+  "child_ids": [
+   "L-goldbach-cut-f0069bffcb1f742549da6d7c"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut7e396892ed9412382409b660.lean",
+  "parent_key": "7e396892ed9412382409b660",
+  "theorem": "Conjectures.Cuts.Cut7e396892ed9412382409b660",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4"
+  ],
+  "parent_body": "↑{x6 ∈ Finset.Ioc x4 (x4 + x4 / (2 : ℕ)) | (4 : ℕ) ≤ x6 ∧ Even x6 ∧ ¬∃ x7 ∈ Finset.range (x6 + (1 : ℕ)), Nat.Prime x7 ∧ Nat.Prime (x6 - x7)}.card ≤ x1 * √↑x4",
+  "premise_body": "↑{x6 ∈ Finset.Ioc x4 (x4 + x4 / (2 : ℕ)) | (4 : ℕ) ≤ x6 ∧ Even x6 ∧ ¬∃ x7 ∈ Finset.range (x6 + (1 : ℕ)), Nat.Prime x7 ∧ Nat.Prime (x6 - x7)}.card ≤ x1 * √↑x4",
+  "child_ids": [
+   "L-goldbach-cut-37cc1c79891c44e32c5341a4"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut7f8b2a2bf46a0ac2bd926e96.lean",
+  "parent_key": "7f8b2a2bf46a0ac2bd926e96",
+  "theorem": "Conjectures.Cuts.Cut7f8b2a2bf46a0ac2bd926e96",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ x3 < (1 : ℝ) ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) < (↑x7 : ℝ)",
+   "(↑x7 : ℝ) < (↑x6 : ℝ) ^ (1 / 2 : ℝ)"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ x3 < (1 : ℝ) ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) < (↑x7 : ℝ)",
+   "(↑x7 : ℝ) < (↑x6 : ℝ) ^ (1 / 2 : ℝ)"
+  ],
+  "parent_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | (4 : ℕ) ≤ x12 ∧ Even x12 ∧ ∀ x13 ∈ Finset.range (x12 + (1 : ℕ)), ¬(Nat.Prime x13 ∧ Nat.Prime (x12 - x13))}.card : ℝ) ≤ x4 * (↑x7 : ℝ) ^ ((1 : ℝ) - x3)",
+  "premise_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | (4 : ℕ) ≤ x12 ∧ Even x12 ∧ ∀ x13 ∈ Finset.range (x12 + (1 : ℕ)), ¬(Nat.Prime x13 ∧ Nat.Prime (x12 - x13))}.card : ℝ) ≤ x4 * (↑x7 : ℝ) ^ ((1 : ℝ) - x3)",
+  "child_ids": [
+   "L-goldbach-cut-63ea08fa770ed242c148422c"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut89664d439aa57f3f323d7470.lean",
+  "parent_key": "89664d439aa57f3f323d7470",
+  "theorem": "Conjectures.Cuts.Cut89664d439aa57f3f323d7470",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ x3 < (1 : ℝ) ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x7 : ℝ) < (↑x6 : ℝ) ^ (1 / 2 : ℝ)"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ x3 < (1 : ℝ) ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x7 : ℝ) < (↑x6 : ℝ) ^ (1 / 2 : ℝ)"
+  ],
+  "parent_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13)}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) ^ ((1 : ℝ) - x3)",
+  "premise_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13)}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) ^ ((1 : ℝ) - x3)",
+  "child_ids": [
+   "L-goldbach-cut-3022f39c298d58ac43cdfa42"
+  ]
+ },
+ {
+  "kind": "numeric_variant_of_parent",
+  "cut": "Cut8aac29d0738f83979aca4f1e.lean",
+  "parent_key": "8aac29d0738f83979aca4f1e",
+  "theorem": "Conjectures.Cuts.Cut8aac29d0738f83979aca4f1e",
+  "position": 1,
+  "parent_guards": [
+   "(∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ))",
+   "∀ (x2 : ℝ) (x3 x4 : ℕ), (100 : ℝ) ≤ x2",
+   "(3 : ℕ) ≤ x3",
+   "x4.Coprime x3",
+   "↑x3 ≤ √x2"
+  ],
+  "premise_guards": [
+   "(∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ))",
+   "∀ (x2 : ℝ) (x3 x4 : ℕ), (100 : ℝ) ≤ x2",
+   "(3 : ℕ) ≤ x3",
+   "x4.Coprime x3",
+   "↑x3 ^ (2 : ℕ) < x2",
+   "(10 : ℝ) ^ (8 : ℕ) ≤ x2"
+  ],
+  "parent_body": "∑ x9 ∈ Finset.Icc (1 : ℕ) ⌊x2⌋₊ with x9 ≡ x4 [MOD x3], ArithmeticFunction.vonMangoldt x9 - x2 / ↑x3.totient ≤ √x2 * (Real.log x2 ^ (2 : ℕ) / ((8 : ℝ) * Real.pi) + Real.log ↑x3 * Real.log x2 / ((2 : ℝ) * Real.pi) + (3 / 4 : ℝ) * Real.log x2 + (1 / 2 : ℝ) * Real.log ↑x3)",
+  "premise_body": "∑ x10 ∈ Finset.Icc (1 : ℕ) ⌊x2⌋₊ with x10 ≡ x4 [MOD x3], ArithmeticFunction.vonMangoldt x10 - x2 / ↑x3.totient ≤ √x2 * (Real.log x2 ^ (2 : ℕ) / ((8 : ℝ) * Real.pi) + Real.log ↑x3 * Real.log x2 / ((2 : ℝ) * Real.pi) + (3 / 4 : ℝ) * Real.log x2 + (1 / 2 : ℝ) * Real.log ↑x3)",
+  "child_ids": [
+   "L-goldbach-cut-971262f09b0550a6a02117f8"
+  ]
+ },
+ {
+  "kind": "numeric_variant_of_parent",
+  "cut": "Cut8aac29d0738f83979aca4f1e.lean",
+  "parent_key": "8aac29d0738f83979aca4f1e",
+  "theorem": "Conjectures.Cuts.Cut8aac29d0738f83979aca4f1e",
+  "position": 2,
+  "parent_guards": [
+   "(∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ))",
+   "∀ (x2 : ℝ) (x3 x4 : ℕ), (100 : ℝ) ≤ x2",
+   "(3 : ℕ) ≤ x3",
+   "x4.Coprime x3",
+   "↑x3 ≤ √x2"
+  ],
+  "premise_guards": [
+   "(∀ (x1 : ℕ) [x2 : NeZero x1] (x3 : DirichletCharacter ℂ x1) (x4 : ℂ), (1 / 2 : ℝ) < x4.re → x3 ≠ (1 : DirichletCharacter ℂ x1) ∨ x4 ≠ (1 : ℂ) → DirichletCharacter.LFunction x3 x4 ≠ (0 : ℂ))",
+   "∀ (x2 : ℝ) (x3 x4 : ℕ), (100 : ℝ) ≤ x2",
+   "(3 : ℕ) ≤ x3",
+   "x4.Coprime x3",
+   "↑x3 ^ (2 : ℕ) < x2",
+   "x2 < (10 : ℝ) ^ (8 : ℕ)"
+  ],
+  "parent_body": "∑ x9 ∈ Finset.Icc (1 : ℕ) ⌊x2⌋₊ with x9 ≡ x4 [MOD x3], ArithmeticFunction.vonMangoldt x9 - x2 / ↑x3.totient ≤ √x2 * (Real.log x2 ^ (2 : ℕ) / ((8 : ℝ) * Real.pi) + Real.log ↑x3 * Real.log x2 / ((2 : ℝ) * Real.pi) + (3 / 4 : ℝ) * Real.log x2 + (1 / 2 : ℝ) * Real.log ↑x3)",
+  "premise_body": "∑ x10 ∈ Finset.Icc (1 : ℕ) ⌊x2⌋₊ with x10 ≡ x4 [MOD x3], ArithmeticFunction.vonMangoldt x10 - x2 / ↑x3.totient ≤ √x2 * (Real.log x2 ^ (2 : ℕ) / ((8 : ℝ) * Real.pi) + Real.log ↑x3 * Real.log x2 / ((2 : ℝ) * Real.pi) + (3 / 4 : ℝ) * Real.log x2 + (1 / 2 : ℝ) * Real.log ↑x3)",
+  "child_ids": [
+   "L-goldbach-cut-b16a8fa56e9b048065004437"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut918f5093c30f3d37bae4832f.lean",
+  "parent_key": "918f5093c30f3d37bae4832f",
+  "theorem": "Conjectures.Cuts.Cut918f5093c30f3d37bae4832f",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "x7 ^ (2 : ℕ) ≤ x6",
+   "(2 : ℕ) * x7 ≤ x6",
+   "↑x6 ^ (7 / 120 : ℝ) * Real.log ↑x6 ^ x3 ≤ ↑x7"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "x7 ^ (2 : ℕ) ≤ x6",
+   "(2 : ℕ) * x7 ≤ x6",
+   "↑x6 ^ (7 / 120 : ℝ) * Real.log ↑x6 ^ x3 ≤ ↑x7"
+  ],
+  "parent_body": "↑{x13 ∈ Finset.Icc (x6 - x7) x6 | (4 : ℕ) ≤ x13 ∧ Even x13 ∧ ∀ x14 ∈ Finset.range (x13 + (1 : ℕ)), ¬(Nat.Prime x14 ∧ Nat.Prime (x13 - x14))}.card ≤ x4 * ↑x7 / Real.log ↑x6 ^ x1",
+  "premise_body": "↑{x13 ∈ Finset.Icc (x6 - x7) x6 | (4 : ℕ) ≤ x13 ∧ Even x13 ∧ ∀ x14 ∈ Finset.range (x13 + (1 : ℕ)), ¬(Nat.Prime x14 ∧ Nat.Prime (x13 - x14))}.card ≤ x4 * ↑x7 / Real.log ↑x6 ^ x1",
+  "child_ids": [
+   "L-goldbach-cut-18e54c1d915aa708ddb46dac"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut92026e931f617a50207fb74b.lean",
+  "parent_key": "92026e931f617a50207fb74b",
+  "theorem": "Conjectures.Cuts.Cut92026e931f617a50207fb74b",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(2 : ℝ) < x1",
+   "(3000 : ℝ) ≤ Real.log x1"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(2 : ℝ) < x1",
+   "(2 : ℝ) < x1",
+   "(3000 : ℝ) ≤ Real.log x1"
+  ],
+  "parent_body": "-(9e-7 * x1 / Real.log x1) ≤ Chebyshev.theta x1 - x1",
+  "premise_body": "-(9e-7 * x1 / Real.log x1) ≤ Chebyshev.theta x1 - x1",
+  "child_ids": [
+   "L-goldbach-cut-aefd03195ebd07fe1c220780"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cut9383ade64cb518c6681c1e7b.lean",
+  "parent_key": "9383ade64cb518c6681c1e7b",
+  "theorem": "Conjectures.Cuts.Cut9383ade64cb518c6681c1e7b",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(2 : ℝ) < x1",
+   "(3000 : ℝ) ≤ Real.log x1"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(2 : ℝ) < x1",
+   "(2 : ℝ) < x1",
+   "(3000 : ℝ) ≤ Real.log x1"
+  ],
+  "parent_body": "Chebyshev.theta x1 - x1 ≤ 9e-7 * x1 / Real.log x1",
+  "premise_body": "Chebyshev.theta x1 - x1 ≤ 9e-7 * x1 / Real.log x1",
+  "child_ids": [
+   "L-goldbach-cut-5dd4b087546c0ff5acb1a0af"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cutae2f2c76df4a751d0b376747.lean",
+  "parent_key": "ae2f2c76df4a751d0b376747",
+  "theorem": "Conjectures.Cuts.Cutae2f2c76df4a751d0b376747",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4",
+   "Even x4"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4",
+   "Even x4"
+  ],
+  "parent_body": "(0 : ℕ) < {x7 ∈ (Finset.range (x4 + (1 : ℕ))).product (Fintype.piFinset fun (x7 : Fin (6 : ℕ)) => Finset.range (x4 + (1 : ℕ))) | Nat.Prime x7.1 ∧ Nat.Prime (x4 - (x7.1 + ∑ x8 : Fin (6 : ℕ), (2 : ℕ) ^ (x7.2 x8 + (1 : ℕ)))) ∧ (↑(∑ x8 : Fin (6 : ℕ), (2 : ℕ) ^ (x7.2 x8 + (1 : ℕ))) : ℝ) ≤ (↑x4 : ℝ) ^ x1}.card",
+  "premise_body": "(0 : ℕ) < {x7 ∈ (Finset.range (x4 + (1 : ℕ))).product (Fintype.piFinset fun (x7 : Fin (6 : ℕ)) => Finset.range (x4 + (1 : ℕ))) | Nat.Prime x7.1 ∧ Nat.Prime (x4 - (x7.1 + ∑ x8 : Fin (6 : ℕ), (2 : ℕ) ^ (x7.2 x8 + (1 : ℕ)))) ∧ (↑(∑ x8 : Fin (6 : ℕ), (2 : ℕ) ^ (x7.2 x8 + (1 : ℕ))) : ℝ) ≤ (↑x4 : ℝ) ^ x1}.card",
+  "child_ids": [
+   "L-goldbach-cut-e293424ce1f2626153c3b001"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cutb9146342e9011f59c12348af.lean",
+  "parent_key": "b9146342e9011f59c12348af",
+  "theorem": "Conjectures.Cuts.Cutb9146342e9011f59c12348af",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∀ (x3 : ℕ), ∃ (x4 : ℝ), (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x7 : ℝ) < (↑x6 : ℝ) ^ (1 / 2 : ℝ)"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∀ (x3 : ℕ), ∃ (x4 : ℝ), (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x7 : ℝ) < (↑x6 : ℝ) ^ (1 / 2 : ℝ)"
+  ],
+  "parent_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13) ∧ Nat.Prime (x12 - x13 + (6 : ℕ))}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) / ((1 : ℝ) + Real.log (↑x6 : ℝ)) ^ x3",
+  "premise_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13) ∧ Nat.Prime (x12 - x13 + (6 : ℕ))}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) / ((1 : ℝ) + Real.log (↑x6 : ℝ)) ^ x3",
+  "child_ids": [
+   "L-goldbach-cut-1aad0242095aa2cddf2cb81b"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cutbf2fd896605060148e8ad1e4.lean",
+  "parent_key": "bf2fd896605060148e8ad1e4",
+  "theorem": "Conjectures.Cuts.Cutbf2fd896605060148e8ad1e4",
+  "position": 1,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "x1 ≤ (1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "parent_body": "(∑ x8 ∈ Finset.range (x5 + (1 : ℕ)) with (3 : ℕ) * x8 ≤ (2 : ℕ) * x5 ∧ (2 : ℕ) * x5 ≤ (6 : ℕ) * x8, ∑ x9 ∈ Finset.range (3 : ℕ), (if Nat.Prime x8 then Real.log ↑x8 else (0 : ℝ)) * if (x5 + (2 : ℕ) * x9 - (2 : ℕ) - x8).Coprime (30 : ℕ) then (15 / 4 : ℝ) else (0 : ℝ)) ≤ ((2 : ℝ) * ∑ x8 ∈ Finset.range (x5 + (1 : ℕ)) with (3 : ℕ) * x8 ≤ (2 : ℕ) * x5 ∧ (2 : ℕ) * x5 ≤ (6 : ℕ) * x8, ∑ x9 ∈ Finset.range (",
+  "premise_body": "(∑ x8 ∈ Finset.range (x5 + (1 : ℕ)) with (3 : ℕ) * x8 ≤ (2 : ℕ) * x5 ∧ (2 : ℕ) * x5 ≤ (6 : ℕ) * x8, ∑ x9 ∈ Finset.range (3 : ℕ), (if Nat.Prime x8 then Real.log ↑x8 else (0 : ℝ)) * if (x5 + (2 : ℕ) * x9 - (2 : ℕ) - x8).Coprime (30 : ℕ) then (15 / 4 : ℝ) else (0 : ℝ)) ≤ ((2 : ℝ) * ∑ x8 ∈ Finset.range (x5 + (1 : ℕ)) with (3 : ℕ) * x8 ≤ (2 : ℕ) * x5 ∧ (2 : ℕ) * x5 ≤ (6 : ℕ) * x8, ∑ x9 ∈ Finset.range (",
+  "child_ids": [
+   "L-goldbach-cut-ad0f843af4758e7ddbe1e9db"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cutc11ef7a674674686b24d5803.lean",
+  "parent_key": "c11ef7a674674686b24d5803",
+  "theorem": "Conjectures.Cuts.Cutc11ef7a674674686b24d5803",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4",
+   "Even x4"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℕ), ∀ (x4 : ℕ), x3 ≤ x4",
+   "Even x4"
+  ],
+  "parent_body": "(∑ x7 ∈ Finset.range (x4 + (1 : ℕ)) with (3 : ℕ) * x7 ≤ (2 : ℕ) * x4 ∧ (2 : ℕ) * x4 ≤ (6 : ℕ) * x7, ∑ x8 ∈ Finset.range (3 : ℕ), (if Nat.Prime x7 then Real.log ↑x7 else (0 : ℝ)) * if (x4 + (2 : ℕ) * x8 - (2 : ℕ) - x7).Coprime (30 : ℕ) then (15 / 4 : ℝ) else (0 : ℝ)) ≤ ((2 : ℝ) * ∑ x7 ∈ Finset.range (x4 + (1 : ℕ)) with (3 : ℕ) * x7 ≤ (2 : ℕ) * x4 ∧ (2 : ℕ) * x4 ≤ (6 : ℕ) * x7, ∑ x8 ∈ Finset.range (",
+  "premise_body": "(∑ x7 ∈ Finset.range (x4 + (1 : ℕ)) with (3 : ℕ) * x7 ≤ (2 : ℕ) * x4 ∧ (2 : ℕ) * x4 ≤ (6 : ℕ) * x7, ∑ x8 ∈ Finset.range (3 : ℕ), (if Nat.Prime x7 then Real.log ↑x7 else (0 : ℝ)) * if (x4 + (2 : ℕ) * x8 - (2 : ℕ) - x7).Coprime (30 : ℕ) then (15 / 4 : ℝ) else (0 : ℝ)) ≤ ((2 : ℝ) * ∑ x7 ∈ Finset.range (x4 + (1 : ℕ)) with (3 : ℕ) * x7 ≤ (2 : ℕ) * x4 ∧ (2 : ℕ) * x4 ≤ (6 : ℕ) * x7, ∑ x8 ∈ Finset.range (",
+  "child_ids": [
+   "L-goldbach-cut-17009a634f3ff36538afa72b"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cutcf51d8fb357af28a2cdd1629.lean",
+  "parent_key": "cf51d8fb357af28a2cdd1629",
+  "theorem": "Conjectures.Cuts.Cutcf51d8fb357af28a2cdd1629",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ x3 < (1 : ℝ) ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x6 : ℝ) ^ (1 / 2 : ℝ) ≤ (↑x7 : ℝ)"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ x3 < (1 : ℝ) ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x6 : ℝ) ^ (1 / 2 : ℝ) ≤ (↑x7 : ℝ)"
+  ],
+  "parent_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13)}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) ^ ((1 : ℝ) - x3)",
+  "premise_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13)}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) ^ ((1 : ℝ) - x3)",
+  "child_ids": [
+   "L-goldbach-cut-1811b70e19a162c57854e389"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cutd78b770f4c99821f4bbd7005.lean",
+  "parent_key": "d78b770f4c99821f4bbd7005",
+  "theorem": "Conjectures.Cuts.Cutd78b770f4c99821f4bbd7005",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ x3 < (1 : ℝ) ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) < (↑x7 : ℝ)",
+   "(↑x6 : ℝ) ^ (1 / 2 : ℝ) ≤ (↑x7 : ℝ)"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∃ (x3 : ℝ) (x4 : ℝ), (0 : ℝ) < x3 ∧ x3 < (1 : ℝ) ∧ (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((7 / 120 : ℝ) + x1) < (↑x7 : ℝ)",
+   "(↑x6 : ℝ) ^ (1 / 2 : ℝ) ≤ (↑x7 : ℝ)"
+  ],
+  "parent_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | (4 : ℕ) ≤ x12 ∧ Even x12 ∧ ∀ x13 ∈ Finset.range (x12 + (1 : ℕ)), ¬(Nat.Prime x13 ∧ Nat.Prime (x12 - x13))}.card : ℝ) ≤ x4 * (↑x7 : ℝ) ^ ((1 : ℝ) - x3)",
+  "premise_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | (4 : ℕ) ≤ x12 ∧ Even x12 ∧ ∀ x13 ∈ Finset.range (x12 + (1 : ℕ)), ¬(Nat.Prime x13 ∧ Nat.Prime (x12 - x13))}.card : ℝ) ≤ x4 * (↑x7 : ℝ) ^ ((1 : ℝ) - x3)",
+  "child_ids": [
+   "L-goldbach-cut-c428f5f20b39a7f3acaf1827"
+  ]
+ },
+ {
+  "kind": "numeric_variant_of_parent",
+  "cut": "Cutee1ebf25f961a8708c0b5d62.lean",
+  "parent_key": "ee1ebf25f961a8708c0b5d62",
+  "theorem": "Conjectures.Cuts.Cutee1ebf25f961a8708c0b5d62",
+  "position": 1,
+  "parent_guards": [
+   "∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2",
+   "Even x2"
+  ],
+  "premise_guards": [
+   "∃ (x1 : ℕ), ∀ (x2 : ℕ), x1 ≤ x2",
+   "Even x2"
+  ],
+  "parent_body": "(2 : ℝ) * ↑{x5 ∈ Finset.range x2 | Nat.Prime x5 ∧ x2 < (3 : ℕ) * x5 ∧ (3 : ℕ) * x5 < (2 : ℕ) * x2 ∧ (1 : ℕ) < x2 - x5 ∧ x2 < (x2 - x5).minFac ^ (5 : ℕ)}.card ≤ (5 : ℝ) * ∑ x5 ∈ Finset.range x2 with Nat.Prime x5 ∧ x2 < (3 : ℕ) * x5 ∧ (3 : ℕ) * x5 < (2 : ℕ) * x2 ∧ (1 : ℕ) < x2 - x5 ∧ x2 < (x2 - x5).minFac ^ (5 : ℕ), ↑(ArithmeticFunction.liouville (x2 - x5)) + (10 : ℝ) * ↑{x5 ∈ {x5 ∈ Finset.range x2 ",
+  "premise_body": "(3 : ℝ) * ↑{x5 ∈ Finset.range x2 | Nat.Prime x5 ∧ x2 < (3 : ℕ) * x5 ∧ (3 : ℕ) * x5 < (2 : ℕ) * x2 ∧ (1 : ℕ) < x2 - x5 ∧ x2 < (x2 - x5).minFac ^ (5 : ℕ)}.card\n        ≤ (5 : ℝ) * ∑ x5 ∈ Finset.range x2 with Nat.Prime x5 ∧ x2 < (3 : ℕ) * x5 ∧ (3 : ℕ) * x5 < (2 : ℕ) * x2 ∧ (1 : ℕ) < x2 - x5 ∧ x2 < (x2 - x5).minFac ^ (5 : ℕ), ↑(ArithmeticFunction.liouville (x2 - x5))\n        + (10 : ℝ) * ↑{x5 ∈ {x5 ∈ ",
+  "child_ids": [
+   "L-goldbach-cut-146df0e8a4a6d892f34d6ed5",
+   "L-goldbach-cut-40b275c9e79a03c74c726025"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cutfbc4468defeae1ab69fec8f0.lean",
+  "parent_key": "fbc4468defeae1ab69fec8f0",
+  "theorem": "Conjectures.Cuts.Cutfbc4468defeae1ab69fec8f0",
+  "position": 1,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "x1 ≤ (1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "x1 ≤ (1 : ℝ)",
+   "∃ (x4 : ℕ), ∀ (x5 : ℕ), x4 ≤ x5",
+   "Even x5"
+  ],
+  "parent_body": "∃ (x8 : ℕ) (x9 : ℕ), Nat.Prime x8 ∧ Nat.Prime x9 ∧ ∃ (x10 : Fin (6 : ℕ) → ℕ), x5 = x8 + x9 + ∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ)) ∧ (↑(∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ))) : ℝ) ≤ (↑x5 : ℝ) ^ x1 ∧ x8 ≤ x9",
+  "premise_body": "∃ (x8 : ℕ) (x9 : ℕ), Nat.Prime x8 ∧ Nat.Prime x9 ∧ ∃ (x10 : Fin (6 : ℕ) → ℕ), x5 = x8 + x9 + ∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ)) ∧ (↑(∑ x11 : Fin (6 : ℕ), (2 : ℕ) ^ (x10 x11 + (1 : ℕ))) : ℝ) ≤ (↑x5 : ℝ) ^ x1 ∧ x8 ≤ x9",
+  "child_ids": [
+   "L-goldbach-cut-20019f4b9e72674ebae6eba7"
+  ]
+ },
+ {
+  "kind": "restates_parent",
+  "cut": "Cutfcd3833d092321388f364867.lean",
+  "parent_key": "fcd3833d092321388f364867",
+  "theorem": "Conjectures.Cuts.Cutfcd3833d092321388f364867",
+  "position": 2,
+  "parent_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "∀ (x3 : ℕ), ∃ (x4 : ℝ), (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((1 / 18 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x7 : ℝ) < (↑x6 : ℝ) ^ (1 / 2 : ℝ)"
+  ],
+  "premise_guards": [
+   "∀ (x1 : ℝ)",
+   "(0 : ℝ) < x1",
+   "(0 : ℝ) < x1",
+   "∀ (x3 : ℕ), ∃ (x4 : ℝ), (0 : ℝ) < x4 ∧ ∃ (x5 : ℕ), ∀ (x6 x7 : ℕ), x5 ≤ x6",
+   "x7 ≤ x6",
+   "(↑x6 : ℝ) ^ ((1 / 18 : ℝ) + x1) ≤ (↑x7 : ℝ)",
+   "(↑x7 : ℝ) < (↑x6 : ℝ) ^ (1 / 2 : ℝ)"
+  ],
+  "parent_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13)}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) / ((1 : ℝ) + Real.log (↑x6 : ℝ)) ^ x3",
+  "premise_body": "(↑{x12 ∈ Finset.Icc (x6 - x7) x6 | Even x12 ∧ ¬(0 : ℕ) < {x13 ∈ Finset.range (x12 + (1 : ℕ)) | Nat.Prime x13 ∧ Nat.Prime (x12 - x13)}.card}.card : ℝ) ≤ x4 * (↑x7 : ℝ) / ((1 : ℝ) + Real.log (↑x6 : ℝ)) ^ x3",
+  "child_ids": [
+   "L-goldbach-cut-636194e8ebff6557ce33020b"
+  ]
+ }
+]
